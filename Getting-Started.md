@@ -3,8 +3,8 @@
 * Eclipse Mars Modeling Distribution
 * Xtext 2.9 SDK (available from http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/ )
 * IncQuery 1.1 Release (available from http://download.eclipse.org/incquery/updates-extra/release/ )
-** Select IncQuery SDK
-** Select EMF-IncQuery Viewers Tooling - GEF4 Zest Support
+ * Select IncQuery SDK
+ * Select EMF-IncQuery Viewers Tooling - GEF4 Zest Support
 
 # Initial checkout
 
